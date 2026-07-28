@@ -1,0 +1,20 @@
+# Android signing configuration — DO NOT commit real values.
+# Copy this file to android/key.properties (which is git-ignored) and fill in
+# your actual signing details before building a signed release APK/AAB.
+#
+# How to generate a keystore:
+#   keytool -genkey -v -keystore my-release-key.jks \
+#     -alias my-key-alias -keyalg RSA -keysize 2048 -validity 10000
+#
+# How to use in CI (GitHub Actions):
+#   1. Base64-encode the .jks file:
+#        base64 -i my-release-key.jks | pbcopy   # macOS
+#        base64 my-release-key.jks | xclip        # Linux
+#   2. Add the encoded value as a repository secret named ANDROID_KEYSTORE.
+#   3. Add the passwords and alias as separate secrets:
+#        KEYSTORE_PASSWORD, KEY_PASSWORD, KEY_ALIAS
+
+storePassword=<your-keystore-password>
+keyPassword=<your-key-password>
+keyAlias=<your-key-alias>
+storeFile=<path-to-your-keystore.jks>
