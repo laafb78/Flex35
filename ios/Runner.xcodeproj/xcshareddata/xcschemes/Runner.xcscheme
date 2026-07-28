@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+   <key>LaunchAction</key>
+   <dict>
+      <key>Runnable</key>
+      <dict>
+         <key>BlueprintIdentifier</key>
+         <string>97C146ED1CF9000F007C117D</string>
+         <key>BuildableName</key>
+         <string>Runner.app</string>
+         <key>BlueprintName</key>
+         <string>Runner</string>
+         <key>ReferencedContainer</key>
+         <string>container:Runner.xcodeproj</string>
+      </dict>
+   </dict>
+</dict>
+</plist>
